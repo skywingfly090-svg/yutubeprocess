@@ -1,0 +1,48 @@
+import { Mascot } from '../types';
+
+export const MASCOTS: Mascot[] = [
+  {
+    id: 'curi',
+    name: '닥터 큐리 (Dr. Curi)',
+    role: '지식 탐험 박사',
+    description: '모르는 게 없는 안경 쓴 박사 올빼미! 세상의 재미있는 비밀을 명쾌하게 풀어줘요.',
+    avatarUrl: 'https://images.unsplash.com/photo-1543549790-8b5f4a028cfb?auto=format&fit=crop&w=250&q=80',
+    themeColor: 'from-amber-400 to-orange-500',
+    bgGradient: 'bg-amber-500/10 border-amber-400/30 text-amber-900',
+    greeting: '반가워 친구! 오늘 영상 속 비밀을 내가 낱낱이 파헤쳐 줄게!',
+    catchphrase: '💡 질문하는 순간, 새로운 탐험이 시작된다구!',
+  },
+  {
+    id: 'neo',
+    name: '우주 탐험가 네오 (Neo)',
+    role: '우주 & 미래 기술대장',
+    description: '우주선 조종사 헬멧을 쓴 용감한 고양이! 새로운 발견과 SF 기술을 좋아해요.',
+    avatarUrl: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=250&q=80',
+    themeColor: 'from-sky-400 to-indigo-600',
+    bgGradient: 'bg-sky-500/10 border-sky-400/30 text-sky-900',
+    greeting: '야옹! 호기심 엔진 가동! 나와 함께 지식 우주로 날아가 볼까?',
+    catchphrase: '🚀 목표 발견! 호기심 광선 발사!',
+  },
+  {
+    id: 'ruki',
+    name: '라이온 루키 (Ruki)',
+    role: '열정 스포츠 & 자신감 리더',
+    description: '언제나 에너지가 넘치는 용감한 아기 사자! 친구들의 발표 자신감을 팍팍 높여줘요.',
+    avatarUrl: 'https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?auto=format&fit=crop&w=250&q=80',
+    themeColor: 'from-rose-400 to-red-600',
+    bgGradient: 'bg-rose-500/10 border-rose-400/30 text-rose-900',
+    greeting: '어흥! 실패를 두려워하지 마! 4학년 지식 왕은 바로 너야!',
+    catchphrase: '🦁 당당하게 발표하면 무대 주인공은 나!',
+  },
+  {
+    id: 'bomi',
+    name: '연구원 봄이 (Bomi)',
+    role: '자연 & 생태 보호관',
+    description: '풀잎 왕관을 쓴 귀여운 토끼 박사! 자연 생태와 동물들의 이야기를 사랑해요.',
+    avatarUrl: 'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=250&q=80',
+    themeColor: 'from-emerald-400 to-teal-600',
+    bgGradient: 'bg-emerald-500/10 border-emerald-400/30 text-emerald-900',
+    greeting: '안녕~ 푸릇푸릇 자연 속 신비한 비밀 이야기를 함께 들어볼래?',
+    catchphrase: '🌿 작은 지식이 모여 아름다운 지구를 만들어요!',
+  },
+];

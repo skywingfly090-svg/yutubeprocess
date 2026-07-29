@@ -1,0 +1,6 @@
+{
+  "name": "초등4학년 맞춤 인포그래픽 & PPT 생성기",
+  "description": "YouTube 동영상을 초등학교 4학년 눈높이에 맞춰 핵심 키워드 5개 선발, 학습 대시보드 렌더링, 인포그래픽 포스터 및 발표용 PPTX 프레젠테이션으로 요약 생성해주는 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
